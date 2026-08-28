@@ -1,4 +1,4 @@
-<img width="1365" height="718" alt="image" src="https://github.com/user-attachments/assets/0f4bd84d-e52a-4377-a341-f8eb8b0c8375" /># Personal Portfolio App
+# Personal Portfolio App
 
 A Flutter-based personal portfolio mobile application showcasing my
 profile, education, skills, hobbies, and projects.
