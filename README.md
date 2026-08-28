@@ -1,17 +1,67 @@
-# personal_portfolio
+# Personal Portfolio App
 
-A new Flutter project.
+A Flutter-based personal portfolio mobile application showcasing my
+profile, education, skills, hobbies, and projects.
 
-## Getting Started
+## About
 
-This project is a starting point for a Flutter application.
+Hi, I am Shreya JS, a 2nd-year Computer Science Engineering student
+at Acharya Institute of Technology. I enjoy coding and developing
+mobile applications using Flutter.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Home screen
+- About Me section
+- Education details
+- Technical skills
+- Soft skills
+- Projects showcase
+- Contact information
+- Bottom navigation
+- Responsive Flutter UI
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+- Git & GitHub
+
+## Projects
+
+### Smart Quiz App
+
+A mobile quiz application where users can answer questions and test
+their knowledge.
+
+**Technologies:** Flutter, Dart
+
+### Expense Tracker
+
+A simple application for adding, storing and managing daily expenses.
+
+**Technologies:** Dart
+
+## Education
+
+**Bachelor of Engineering — Computer Science and Engineering**
+
+Acharya Institute of Technology  
+2nd Year
+
+## Contact
+
+- Email: shreya.dev@example.com
+- LinkedIn: linkedin.com/in/yourprofile
+- GitHub: github.com/yourusername
+
+## How to Run
+
+1. Install Flutter.
+2. Clone this repository.
+3. Open the project in VS Code.
+4. Run:
+
+```bash
+flutter pub get
