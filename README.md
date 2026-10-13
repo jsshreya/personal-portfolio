@@ -81,12 +81,13 @@ Acharya Institute of Technology
 <img width="1365" height="727" alt="image" src="https://github.com/user-attachments/assets/1e3e0014-5cdb-422a-a0a8-e00374945c7a" />
 
 
-## 📥 Download APK
-
-[Download Personal- porfolio APK](https://drive.google.com/file/d/1AZCHU2rue8houVAj8hYq2mmJMJBQfdzC/view?usp=sharing)
 
 ### Contact
 <img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/bcfeeced-efec-49d9-b202-51086bcdb924" />
+
+## 📥 Download APK
+
+[Download Personal- porfolio APK](https://drive.google.com/file/d/1AZCHU2rue8houVAj8hYq2mmJMJBQfdzC/view?usp=sharing)
 
 ```bash
 flutter pub get
